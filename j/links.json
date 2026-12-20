@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-20",
   "links": {
     "2611F01": {
       "url": "https://store.yamatabi.shop/items/145626513"
@@ -52,6 +52,58 @@
     },
     "2611B04": {
       "page": "sns"
+    },
+    "2701F01": {
+      "url": "https://store.yamatabi.shop/products/warm-air-merino-hoodie-yamatabi134"
+    },
+    "2701F02": {
+      "url": "https://store.yamatabi.shop/products/polartec-alpha-direct-90-ul-tights-aug024"
+    },
+    "2701F03": {
+      "url": "https://yamatabitabi.com/archives/195790"
+    },
+    "2701F04": {
+      "url": "https://store.yamatabi.shop/products/cordura-windproof-mittens-saw021"
+    },
+    "2701B01": {
+      "url": "https://youtu.be/_BvPn25bmIY"
+    },
+    "2701B03": {
+      "url": "https://store.yamatabi.shop/"
+    },
+    "2701B04": {
+      "page": "sns"
+    },
+    "2701B02": {
+      "page": "ranking",
+      "title": "先月の人気商品",
+      "lead": "山旅ショップで直近30日によく選ばれた4つです。",
+      "items": [
+        {
+          "name": "アルファダイレクト90 イヤーマフキャップ",
+          "price": "¥9,490(税込)",
+          "url": "https://store.yamatabi.shop/products/polartec-alpha-direct-90-earflap-cap-aug044",
+          "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/b3d258634eb388765c815876a1a52409.jpg?width=300"
+        },
+        {
+          "name": "メモリ付き登山用ウォータボトル500ml",
+          "price": "¥1,190(税込)",
+          "url": "https://store.yamatabi.shop/products/graduated-water-bottle-500ml-ali047",
+          "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/ac77626fabc1e90b15bda329f101de9f.jpg?width=300"
+        },
+        {
+          "name": "7Elements スタンダードキャップ",
+          "price": "¥7,990(税込)",
+          "url": "https://store.yamatabi.shop/products/7elements-standard-cap-aug041",
+          "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/cap_01.jpg?width=300"
+        },
+        {
+          "name": "オールメッシュ・アクティブメリノ・ロングスリーブティー",
+          "price": "¥15,990(税込)",
+          "url": "https://store.yamatabi.shop/products/all-mesh-active-merino-long-sleeve-shirt-sn134",
+          "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/allmesh_LS_CharcoalGray_front.jpg?width=300"
+        }
+      ]
     }
   },
   "sns": [
