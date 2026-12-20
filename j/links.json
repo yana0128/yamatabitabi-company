@@ -77,7 +77,7 @@
     "2701B02": {
       "page": "ranking",
       "title": "先月の人気商品",
-      "lead": "山旅ショップで直近30日によく選ばれた4つです。",
+      "lead": "山旅ショップで直近30日によく選ばれた商品です。",
       "items": [
         {
           "name": "アルファダイレクト90 イヤーマフキャップ",
@@ -92,10 +92,10 @@
           "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/ac77626fabc1e90b15bda329f101de9f.jpg?width=300"
         },
         {
-          "name": "7Elements スタンダードキャップ",
-          "price": "¥7,990(税込)",
-          "url": "https://store.yamatabi.shop/products/7elements-standard-cap-aug041",
-          "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/cap_01.jpg?width=300"
+          "name": "ポッサムメリノ・グローブ",
+          "price": "¥6,190(税込)",
+          "url": "https://store.yamatabi.shop/products/possum-merino-gloves-possum021",
+          "image": "https://cdn.shopify.com/s/files/1/0745/1102/4295/files/b2b66f6547647efb6e3f3dd2bd6d6be5.jpg?width=300"
         },
         {
           "name": "オールメッシュ・アクティブメリノ・ロングスリーブティー",
